@@ -1,0 +1,14 @@
+{
+  "_name": "qwen4-35b-a3b decode-first, RX 9070 XT (gfx1201), llama.cpp Vulkan build 13043",
+  "_c1_decode_tok_s": 47.40,
+  "_baseline_tok_s": 31.69,
+  "_gain": "+49.6%",
+  "_ceiling_1_draft_tok_s": 59,
+  "_pct_of_ceiling": 0.80,
+  "_prefill_4k_32k": [414, 513],
+  "_vram": "15.91 / 15.92 GiB",
+  "model": "UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+  "draft": "MTP/mtp-Qwen4-35B-A3B-Q8_0.gguf",
+  "args": "-dev Vulkan0 -ngl 99 -ncmoe 27 -fa on -ctk q8_0 -ctv q8_0 -c 131072 --parallel 1 -lzm auto --spec-draft-n-max 2",
+  "_alt_agentic": "same plus -lm none: decode 43.92, prefill 1041 / 1471"
+}
